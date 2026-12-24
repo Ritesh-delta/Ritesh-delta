@@ -96,7 +96,7 @@ Passionate about AI/ML and Data Structures, I enjoy solving problems and buildin
 ## 🧩 LeetCode Stats
 
 <div align="center">
-  <img src="https://leetcard.jacoblin.cool/IBe2ZEaiLm?theme=dark&font=Fira%20Code&ext=heatmap" />
+  <img src="https://leetcard.jacoblin.cool/ritesh_53y?theme=dark&font=Fira%20Code&ext=heatmap" />
 </div>
 
 ### 🔥 LeetCode Streak Focus
