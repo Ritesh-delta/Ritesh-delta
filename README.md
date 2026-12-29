@@ -124,7 +124,7 @@ Passionate about AI/ML and Data Structures, I enjoy solving problems and buildin
   <a href="mailto:ritesh.yadav.pfpfill@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-  <a href="https://leetcode.com/IBe2ZEaiLm">
+  <a href="https://leetcode.com/ritesh_53y">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
   </a>
 </div>
